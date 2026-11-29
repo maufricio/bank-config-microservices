@@ -3,9 +3,9 @@ build:
   version: "3.0"
 
 accounts:
-  message: "Welcome to TheRealCodeShow Bank"
+  message: "Welcome to Loans QA TheRealCodeShow Bank"
   contactDetails:
-    name: "Mauricio Perez"
-    email: "mauriciomaps42@gmail.com"
+    name: "David Perez"
+    email: "david@gmail.com"
   onCallSupport:
-    -(503) 6088-9693
+    -(503) 8989-8686
