@@ -2,7 +2,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "Welcome to TheRealCodeShow Bank accounts related prod APIs"
+  message: "Welcome to TheRealCodeShow Bank accounts related production APIs"
   contactDetails:
     name: "Reine Aishwarya - Product Owner"
     email: "{cipher}9ff289043c7fe4d68518ce58d98a40ff50ab8841699f8d2a4c9a861f21f83943d32c1714aaadde4c25eec07d71fd9875"
