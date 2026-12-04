@@ -3,7 +3,7 @@ build:
   version: "3.0"
 
 accounts:
-  message: "Welcome to Cards PROD service TheRealCodeShow Bank"
+  message: "Welcome to Cards PRODUCTION service TheRealCodeShow Bank"
   contactDetails:
     name: "Mauricio Perez"
     email: "mauriciomaps42@gmail.com"
