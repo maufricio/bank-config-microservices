@@ -3,7 +3,7 @@ build:
   version: "3.0"
 
 cards:
-  message: "Welcome to Cards PRODUCTION service TheRealCodeShow Bank"
+  message: "Welcome to Cards webhook production service TheRealCodeShow Bank"
   contactDetails:
     name: "Mauricio Perez"
     email: "mauriciomaps42@gmail.com"
