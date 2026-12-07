@@ -2,7 +2,7 @@
 build:
   version: "3.0"
 
-accounts:
+cards:
   message: "Welcome to Cards PRODUCTION service TheRealCodeShow Bank"
   contactDetails:
     name: "Mauricio Perez"
